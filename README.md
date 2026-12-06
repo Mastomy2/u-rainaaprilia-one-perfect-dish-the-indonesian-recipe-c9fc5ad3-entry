@@ -1,8 +1,8 @@
 # One Perfect Dish: Rendang Sapi
 
 [![make.fun](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3.svg)](https://make.fun/competitions/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
-[![rank](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/Mastomy2/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/rank.svg)](https://make.fun/competitions/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
-[![reward](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/Mastomy2/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/reward.svg)](https://make.fun/competitions/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
+[![rank](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/Mastomy2/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3-entry/rank.svg)](https://make.fun/competitions/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
+[![reward](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/Mastomy2/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3-entry/reward.svg)](https://make.fun/competitions/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 
 Entry for the [One Perfect Dish: The Indonesian Recipe Bounty](https://make.fun/competitions/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3) on make.fun.
 
